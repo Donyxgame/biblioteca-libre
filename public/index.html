@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d19">
+
+  <title>Biblioteca Libre | Tu mundo de libros</title>
+
+  <meta name="description"
+    content="Descubre miles de libros con Biblioteca Libre. Lee, aprende y explora desde cualquier lugar.">
+
+  <link rel="stylesheet" href="/styles.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <a href="/" class="logo">
+    BIBLIOTECA<span>LIBRE</span>
+  </a>
+
+  <nav class="nav-links">
+    <a href="#inicio">Inicio</a>
+    <a href="#catalogo">Biblioteca</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#precios">Membresía</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button id="loginNav" class="btn btn-outline">
+      Iniciar sesión
+    </button>
+
+    <button id="joinNav" class="btn btn-gold">
+      Empezar gratis
+    </button>
+
+    <button id="accountNav" class="btn btn-gold hidden">
+      Mi cuenta
+    </button>
+  </div>
+
+  <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú">
+    ☰
+  </button>
+
+</header>
+
+<main>
+
+  <!-- HERO -->
+
+  <section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+      <span class="eyebrow">
+        TU BIBLIOTECA DIGITAL
+      </span>
+
+      <h1>
+        Historias que te
+        <em>llevan más lejos.</em>
+      </h1>
+
+      <p>
+        Descubre nuevos mundos, aprende algo cada día
+        y encuentra inspiración en miles de páginas.
+        Todo en un solo lugar.
+      </p>
+
+      <div class="hero-buttons">
+
+        <button class="btn btn-gold btn-large" id="heroJoin">
+          Empezar 30 días gratis →
+        </button>
+
+        <a href="#catalogo" class="text-link">
+          Explorar biblioteca
+        </a>
+
+      </div>
+
+      <p class="pricing-note">
+        Hoy pagas $0.01, luego $1/mes. Cancela cuando quieras.
+      </p>
+
+    </div>
+
+    <div class="hero-books">
+
+      <div class="hero-book book-one">
+        <small>CRECIMIENTO PERSONAL</small>
+        <strong>El poder de los hábitos</strong>
+        <span>LECTURAS DESTACADAS</span>
+      </div>
+
+      <div class="hero-book book-two">
+        <small>NEGOCIOS</small>
+        <strong>El arte de la estrategia</strong>
+        <span>APRENDE Y CRECE</span>
+      </div>
+
+      <div class="hero-book book-three">
+        <small>GRANDES HISTORIAS</small>
+        <strong>Un mundo por descubrir</strong>
+        <span>BIBLIOTECA LIBRE</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- BENEFICIOS -->
+
+  <section class="benefits section" id="beneficios">
+
+    <div class="section-heading">
+      <span class="eyebrow">DESCUBRE MÁS</span>
+
+      <h2>
+        Mucho más que
+        <em>una biblioteca.</em>
+      </h2>
+    </div>
+
+    <div class="benefit-grid">
+
+      <article class="benefit-card">
+        <span class="benefit-icon">▤</span>
+        <h3>Libros para todos</h3>
+        <p>
+          Novelas, negocios, historia, ciencia y
+          crecimiento personal.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <span class="benefit-icon">⌕</span>
+        <h3>Encuentra lo que buscas</h3>
+        <p>
+          Explora el catálogo y encuentra libros
+          por título, autor o categoría.
+        </p>
+      </article>
+
+      <article class="benefit-card">
+        <span class="benefit-icon">↧</span>
+        <h3>Lee donde quieras</h3>
+        <p>
+          Accede desde tu computadora, tablet
+          o teléfono móvil.
+        </p>
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- CATALOGO -->
+
+  <section class="catalog section" id="catalogo">
+
+    <div class="catalog-heading">
+
+      <div>
+        <span class="eyebrow">EXPLORA Y DESCUBRE</span>
+        <h2>La biblioteca</h2>
+      </div>
+
+      <div class="search-box">
+        <input
+          type="search"
+          id="search"
+          placeholder="Buscar libros o autores..."
+        >
+
+        <button id="searchBtn" aria-label="Buscar">
+          ⌕
+        </button>
+      </div>
+
+    </div>
+
+    <div class="filters" id="filters">
+
+      <button class="filter-chip active" data-cat="">
+        Todos
+      </button>
+
+      <button class="filter-chip" data-cat="Novelas">
+        Novelas
+      </button>
+
+      <button class="filter-chip" data-cat="Autoayuda">
+        Autoayuda
+      </button>
+
+      <button class="filter-chip" data-cat="Negocios">
+        Negocios
+      </button>
+
+      <button class="filter-chip" data-cat="Historia">
+        Historia
+      </button>
+
+      <button class="filter-chip" data-cat="Ciencia">
+        Ciencia
+      </button>
+
+      <button class="filter-chip" data-cat="Infantil">
+        Infantil
+      </button>
+
+    </div>
+
+    <div class="books-grid" id="books">
+
+      <div class="empty-state">
+        Inicia sesión y activa tu membresía para
+        explorar nuestra biblioteca.
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRECIOS -->
+
+  <section class="pricing-section section" id="precios">
+
+    <span class="eyebrow">MEMBRESÍA EXCLUSIVA</span>
+
+    <h2>
+      Todo lo que quieres leer.
+      <em>Por solo $1 al mes.</em>
+    </h2>
+
+    <div class="pricing-card">
+
+      <span class="eyebrow">
+        MEMBRESÍA BIBLIOTECA LIBRE
+      </span>
+
+      <div class="price">
+        <strong>$0.01</strong>
+        <span>USD hoy</span>
+      </div>
+
+      <div class="price-description">
+        Después de los primeros 30 días:
+        <strong>$1.00 USD / mes</strong>
+      </div>
+
+      <ul>
+        <li>✓ Acceso completo al catálogo</li>
+        <li>✓ Libros de todas las categorías</li>
+        <li>✓ Lectura y descarga de PDF disponibles</li>
+        <li>✓ Cuenta personal</li>
+        <li>✓ Cancela cuando quieras</li>
+      </ul>
+
+      <button class="btn btn-gold btn-large full" id="priceJoin">
+        Empezar 30 días gratis →
+      </button>
+
+      <p class="pricing-note">
+        Hoy pagas $0.01, luego $1/mes.
+        Cancela cuando quieras.
+      </p>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+  <a href="/" class="logo">
+    BIBLIOTECA<span>LIBRE</span>
+  </a>
+
+  <div class="footer-links">
+    <a href="/terms.html">Términos y condiciones</a>
+    <a href="/refund.html">Política de reembolso</a>
+  </div>
+
+  <span>© 2026 Biblioteca Libre</span>
+
+</footer>
+
+<!-- MODAL REGISTRO / LOGIN -->
+
+<div class="modal hidden" id="authModal">
+
+  <div class="modal-card">
+
+    <button class="close-modal" id="closeModal">×</button>
+
+    <span class="eyebrow">BIENVENIDO</span>
+
+    <h2 id="authTitle">Crea tu cuenta</h2>
+
+    <form id="authForm">
+
+      <input
+        type="email"
+        id="email"
+        placeholder="Correo electrónico"
+        required
+      >
+
+      <input
+        type="password"
+        id="password"
+        placeholder="Contraseña (mínimo 8 caracteres)"
+        minlength="8"
+        required
+      >
+
+      <button class="btn btn-gold btn-large full" id="authSubmit">
+        Crear cuenta
+      </button>
+
+    </form>
+
+    <p class="error-message" id="authError"></p>
+
+    <p class="switch-auth" id="switchAuth">
+      ¿Ya tienes cuenta?
+      <a>Inicia sesión</a>
+    </p>
+
+    <p class="small-note">
+      Al continuar aceptas nuestros
+      <a href="/terms.html">Términos y condiciones</a>.
+    </p>
+
+  </div>
+
+</div>
+
+<!-- PANEL DE USUARIO -->
+
+<div class="modal hidden" id="accountModal">
+
+  <div class="modal-card modal-wide">
+
+    <button class="close-modal" id="closeAccount">×</button>
+
+    <span class="eyebrow">MI ESPACIO PERSONAL</span>
+
+    <h2>Mi cuenta</h2>
+
+    <div id="accountInfo"></div>
+
+    <h3>Mis libros guardados</h3>
+
+    <div id="savedBooks" class="saved-list"></div>
+
+    <button class="btn btn-outline" id="cancelSub">
+      Cancelar renovación
+    </button>
+
+    <button class="btn btn-outline" id="logout">
+      Cerrar sesión
+    </button>
+
+  </div>
+
+</div>
+
+<!-- PANEL ADMINISTRADOR -->
+
+<div class="modal hidden" id="adminModal">
+
+  <div class="modal-card modal-wide">
+
+    <button class="close-modal" id="closeAdmin">×</button>
+
+    <span class="eyebrow">ADMINISTRACIÓN</span>
+
+    <h2>Publicar nuevo libro</h2>
+
+    <form id="bookForm" class="admin-form">
+
+      <input
+        name="title"
+        placeholder="Título del libro"
+        required
+      >
+
+      <input
+        name="author"
+        placeholder="Autor"
+        required
+      >
+
+      <select name="category" required>
+        <option value="">Seleccionar categoría</option>
+        <option>Novelas</option>
+        <option>Autoayuda</option>
+        <option>Negocios</option>
+        <option>Historia</option>
+        <option>Ciencia</option>
+        <option>Infantil</option>
+      </select>
+
+      <textarea
+        name="description"
+        placeholder="Descripción del libro"
+      ></textarea>
+
+      <label>
+        Portada del libro
+        <input type="file" name="cover" accept="image/*">
+      </label>
+
+      <label>
+        Archivo PDF
+        <input
+          type="file"
+          name="pdf"
+          accept="application/pdf"
+          required
+        >
+      </label>
+
+      <button class="btn btn-gold btn-large full">
+        Publicar libro
+      </button>
+
+    </form>
+
+    <p id="adminMsg" class="error-message"></p>
+
+  </div>
+
+</div>
+
+<script src="/app.js"></script>
+
+</body>
+</html>
